@@ -770,9 +770,9 @@ function renderMenuItem(option, menu, currentY, menuTop, idx) {
             itemTextX = (18 * menu.scale) + (padding * 8);
         }
 
-        if(option.icon.indexOf("fluent.") == 0) {
+        itemTextX += (padding * 2);
 
-            itemTextX += (padding * 2);
+        if(option.icon.indexOf("fluent.") == 0) {
 
             if(firstFluent) {
                 firstFluent = false;

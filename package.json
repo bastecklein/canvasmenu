@@ -1,8 +1,15 @@
 {
     "name": "canvasmenu",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Library for displaying a menu on an HTML canvas element.",
-    "keywords": ["javascript", "canvas", "menu", "library", "ape apps", "module"],
+    "keywords": [
+        "javascript",
+        "canvas",
+        "menu",
+        "library",
+        "ape apps",
+        "module"
+    ],
     "homepage": "https://www.ape-apps.com",
     "bugs": {
         "email": "support@ape-apps.com"
